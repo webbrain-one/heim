@@ -1,3 +1,5 @@
+
+
 <div align = center>
 
 # ~/heim
@@ -14,7 +16,7 @@ Here you'll find my [NixOS](https://nixos.org/) & [home-manager](https://github.
 - Secure Boot ([lanzaboote](https://github.com/nix-community/lanzaboote))
 - Secrets provisioning using a separate private repo ([sops-nix](https://github.com/Mic92/sops-nix))
 - Remote unattended bootstrapping via SSH ([nixos-anywhere](https://github.com/nix-community/nixos-anywhere))
-- Carefuly crafted Wayland DE ([Hyprland](https://hyprland.org/))
+- Carefully crafted Wayland DE ([Hyprland](https://hyprland.org/))
   - <details>
     <summary>Components used</summary>
 
